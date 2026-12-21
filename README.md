@@ -3,9 +3,9 @@
 A Tableau story deck analyzing profit performance across U.S. regions, with a focus on the South. The deck highlights KPI attainment at regional and state levels and shows quarterly profit ratio trends.
 
 ## Project Contents
-- `Tableau stories 1.pptx` — the story deck exported from Tableau.
-- `superstore-excel format.xlsx` — Superstore dataset used for the analysis.
-- `README.md` — project overview and key insights.
+- `Tableau stories 1.pptx`: the story deck exported from Tableau.
+- `superstore-excel format.xlsx`: Superstore dataset used for the analysis.
+- `README.md`: project overview and key insights.
 
 ## Key Insights (from the deck)
 - The South region underperforms relative to other regions in recent months.
